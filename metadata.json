@@ -1,0 +1,8 @@
+{
+  "name": "CAREERFORGE AI",
+  "description": "AI-powered multi-agent resume analyzer, skill-gap diagnostic, and personalized career roadmap builder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
