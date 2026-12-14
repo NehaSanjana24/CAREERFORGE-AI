@@ -2,7 +2,6 @@
 
 **AI-Powered Resume Analyzer, Skill-Gap Diagnostic & Personalized Career Roadmap Builder**
 
-- **Live App (Shared URL):** https://ais-pre-by33bp6m4ixyurnm7tmyu5-678567515781.asia-southeast1.run.app
 - **Development Preview URL:** https://ais-dev-by33bp6m4ixyurnm7tmyu5-678567515781.asia-southeast1.run.app
 
 ---
